@@ -94,6 +94,12 @@ a:hover {
     text-decoration-color: initial;
 }
 
+video {
+    max-width: 100%;
+    height: auto;
+    align-self: center;
+}
+
 ul, ol {
     list-style-position: inside;
 }

@@ -18,8 +18,8 @@ It was an absolutely great time though, seeing so many people I've known for a w
 
 The picture above was a bit after we watched the sunrise. I also have a REALLY TERRIBLY MADE video of the sunrise slowly showing up right below. Sorry for the shaking and the random ISO changes LMFAO it was on phone and it was actually the coldest time during my trip so hands were cold as fuck
 
-<video controls preload="metadata" muted playsinline>
-  <source src="/videos/sunrisefast-hevc.mp4" type='video/mp4; codecs="hvc1"' />
+<video controls preload="metadata" muted playsinline width="1280" height="720">
+  <source src="/videos/sunrisefast-hevc.mp4" type='video/mp4; codecs="hvc1.1.6.L90.90"' />
   <source src="/videos/sunrisefast-h264.mp4" type="video/mp4" />
   Your browser does not support the video tag.
 </video>
